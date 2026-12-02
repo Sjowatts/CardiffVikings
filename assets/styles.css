@@ -5,14 +5,9 @@ body {
     color: #fff;
     margin: 0;
     padding: 0;
-  background: url('cardiff-vikings-responsive-site/assets/images/basketball-court.jpg') no-repeat center center fixed;
-  background-size: cover;
-  background-blend-mode: overlay;
 }
 
 header {
-    background-image: url('logo.jpg'); /* Replace 'your-hero-image.jpg' with your actual image path */
-    background-position: center;
     padding: 30px 10px;
     text-align: center;
 }
@@ -187,16 +182,6 @@ footer {
     margin-bottom: 10px;
 }
 
-body {
-    color: #ffffff;
-    font-family: Arial, sans-serif;
-    color: #fff;
-    margin: 0;
-    padding: 0;
-  background: url('cardiff-vikings-responsive-site/assets/images/basketball-court.jpg') no-repeat center center fixed;
-  background-size: cover;
-  background-blend-mode: overlay;
-}
 
 header {
     background-color: #000000;
@@ -222,17 +207,6 @@ nav ul li a {
 
 h1, h2, h3 {
     color: #00e1ff;
-}
-
-header, footer {
-    background-color: #000;
-    background-image: repeating-linear-gradient(
-        45deg,
-        #000,
-        #000 10px,
-        #494949 10px,
-        #000000 20px
-    );
 }
 
 @media (max-width: 768px) {
@@ -265,27 +239,7 @@ header h1 {
 }
 
 /* Optional: Force footer to stick to bottom */
-body {
-    color: #ffffff;
-    font-family: Arial, sans-serif;
-    color: #fff;
-    margin: 0;
-    padding: 0;
-  background: url('cardiff-vikings-responsive-site/assets/images/basketball-court.jpg') no-repeat center center fixed;
-  background-size: cover;
-  background-blend-mode: overlay;
-}
 
-body {
-    color: #ffffff;
-    font-family: Arial, sans-serif;
-    color: #fff;
-    margin: 0;
-    padding: 0;
-  background: url('cardiff-vikings-responsive-site/assets/images/basketball-court.jpg') no-repeat center center fixed;
-  background-size: cover;
-  background-blend-mode: overlay;
-}
 
 main {
   flex: 1;
@@ -296,16 +250,6 @@ footer {
   text-align: center;
 }
 
-body {
-    color: #ffffff;
-    font-family: Arial, sans-serif;
-    color: #fff;
-    margin: 0;
-    padding: 0;
-  background: url('cardiff-vikings-responsive-site/assets/images/basketball-court.jpg') no-repeat center center fixed;
-  background-size: cover;
-  background-blend-mode: overlay;
-}
 /* === SWBA Table Styles === */
 .swba-table {
   overflow-x: auto;
@@ -324,4 +268,24 @@ body {
 .swba-table th {
   background-color: #00e1ff; /* Gold highlight */
   color: #000;
+}
+
+/* Keyboard focus ring, in the club blue */
+:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+/* Primary call to action (Tailwind 2 has no sky colours, so set it here) */
+.btn-join {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.375rem;
+  background-color: #00e1ff;
+  color: #000;
+  font-weight: 700;
+}
+.btn-join:hover {
+  background-color: #7af0ff;
 }
